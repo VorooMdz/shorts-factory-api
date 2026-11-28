@@ -1086,5 +1086,20 @@
     "paleta_color": "Violeta Eléctrico",
     "programado_para_madrid": "27/11/2026 a las 18:00",
     "fecha_publicacion": "2026-11-27T14:17:22.058Z"
+  },
+  {
+    "id_concepto": "amenaza_del_estereotipo_steele",
+    "subrama": "Rendimiento y Presión",
+    "titulo": "¿Por qué marcar tu género baja tu nota en un examen? 📝",
+    "keywords_concepto": [
+      "amenaza del estereotipo",
+      "claude steele",
+      "rendimiento bajo presion",
+      "efecto de priming",
+      "psicologia cognitiva"
+    ],
+    "paleta_color": "Naranja Fuego",
+    "programado_para_madrid": "28/11/2026 a las 18:00",
+    "fecha_publicacion": "2026-11-28T14:24:51.372Z"
   }
 ]
