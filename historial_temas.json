@@ -1101,5 +1101,20 @@
     "paleta_color": "Naranja Fuego",
     "programado_para_madrid": "28/11/2026 a las 18:00",
     "fecha_publicacion": "2026-11-28T14:24:51.372Z"
+  },
+  {
+    "id_concepto": "supersticion_paloma_skinner",
+    "subrama": "Psicología del Aprendizaje",
+    "titulo": "¿Por qué tu cerebro inventa rituales de la suerte? 🕊️",
+    "keywords_concepto": [
+      "condicionamiento operante",
+      "supersticion de skinner",
+      "refuerzo accidental",
+      "sesgos de causalidad",
+      "rituales de suerte"
+    ],
+    "paleta_color": "Rojo Carmesí",
+    "programado_para_madrid": "29/11/2026 a las 18:00",
+    "fecha_publicacion": "2026-11-29T14:25:54.289Z"
   }
 ]
