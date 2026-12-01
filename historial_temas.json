@@ -1131,5 +1131,20 @@
     "paleta_color": "Verde Neón",
     "programado_para_madrid": "30/11/2026 a las 18:00",
     "fecha_publicacion": "2026-11-30T14:13:08.286Z"
+  },
+  {
+    "id_concepto": "tarea_seleccion_wason_confirmacion",
+    "subrama": "Sesgos Cognitivos",
+    "titulo": "¿Por qué fallas este simple test de cartas? 🃏 🧠",
+    "keywords_concepto": [
+      "tarea de seleccion de wason",
+      "sesgo de confirmacion",
+      "falsacionismo",
+      "psicologia del razonamiento",
+      "peter wason"
+    ],
+    "paleta_color": "Magenta Vibrante",
+    "programado_para_madrid": "01/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-01T14:25:07.978Z"
   }
 ]
