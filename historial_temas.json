@@ -1146,5 +1146,20 @@
     "paleta_color": "Magenta Vibrante",
     "programado_para_madrid": "01/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-01T14:25:07.978Z"
+  },
+  {
+    "id_concepto": "sacudida_hipnica_reflejo",
+    "subrama": "Neurobiología del Sueño",
+    "titulo": "¿Por qué sientes que te caes al vacío al dormirte? 🛏️",
+    "keywords_concepto": [
+      "sacudida hípnica",
+      "mioclonía del sueño",
+      "sensación de caída",
+      "atonía muscular",
+      "evolución cerebral"
+    ],
+    "paleta_color": "Cian Eléctrico",
+    "programado_para_madrid": "02/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-02T14:28:11.827Z"
   }
 ]
