@@ -1161,5 +1161,20 @@
     "paleta_color": "Cian Eléctrico",
     "programado_para_madrid": "02/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-02T14:28:11.827Z"
+  },
+  {
+    "id_concepto": "pareidolia_reconocimiento_facial",
+    "subrama": "Percepción e Ilusiones",
+    "titulo": "¿Por qué ves caras en todos lados? 👀",
+    "keywords_concepto": [
+      "pareidolia",
+      "reconocimiento facial",
+      "evolución",
+      "ilusión visual",
+      "supervivencia"
+    ],
+    "paleta_color": "Amarillo Dorado",
+    "programado_para_madrid": "04/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-04T15:10:14.558Z"
   }
 ]
