@@ -1176,5 +1176,20 @@
     "paleta_color": "Amarillo Dorado",
     "programado_para_madrid": "04/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-04T15:10:14.558Z"
+  },
+  {
+    "id_concepto": "quimica_dopamina_incertidumbre_sapolsky",
+    "subrama": "Química y Dopamina",
+    "titulo": "¿Por qué te obsesiona lo que no es seguro? 🧠",
+    "keywords_concepto": [
+      "dopamina",
+      "anticipación",
+      "incertidumbre",
+      "Robert Sapolsky",
+      "adicción a la probabilidad"
+    ],
+    "paleta_color": "Violeta Eléctrico",
+    "programado_para_madrid": "05/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-05T14:08:53.841Z"
   }
 ]
