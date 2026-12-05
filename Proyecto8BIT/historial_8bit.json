@@ -925,5 +925,21 @@
     "programado_para_madrid": "2026-12-04 18:00",
     "youtube_video_id": "T01eIbytGuQ",
     "fecha_publicacion": "2026-12-04T15:08:11.777Z"
+  },
+  {
+    "id_concepto": "mariner_1_bug_guion_omitido_1962",
+    "subrama": "Bugs Letales y Errores de Ingeniería",
+    "titulo": "El guion que destruyó el Mariner 1 de la NASA",
+    "keywords_concepto": [
+      "Mariner 1",
+      "NASA",
+      "bug espacial",
+      "error de código",
+      "desastre aeroespacial",
+      "ingeniería de software"
+    ],
+    "programado_para_madrid": "2026-12-05 18:00",
+    "youtube_video_id": "KwtGznQ-krM",
+    "fecha_publicacion": "2026-12-05T15:17:44.700Z"
   }
 ]
