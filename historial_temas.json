@@ -1191,5 +1191,20 @@
     "paleta_color": "Violeta Eléctrico",
     "programado_para_madrid": "05/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-05T14:08:53.841Z"
+  },
+  {
+    "id_concepto": "friccion_ambiental_arquitectura_eleccion_thorndike",
+    "subrama": "Psicología de Hábitos",
+    "titulo": "¿Por qué bebes más agua sin darte cuenta? 🥤",
+    "keywords_concepto": [
+      "fricción ambiental",
+      "arquitectura de la elección",
+      "diseño de hábitos",
+      "nudge",
+      "Anne Thorndike"
+    ],
+    "paleta_color": "Naranja Fuego",
+    "programado_para_madrid": "10/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-10T14:09:14.078Z"
   }
 ]
