@@ -958,5 +958,20 @@
     "programado_para_madrid": "2026-12-10 18:00",
     "youtube_video_id": "vvNSs76yO2k",
     "fecha_publicacion": "2026-12-10T15:30:26.230Z"
+  },
+  {
+    "id_concepto": "mirai_botnet_minecraft_dyn_2016",
+    "subrama": "Ciberespionaje y Jaque Mate al Sistema",
+    "titulo": "El Botnet que Apagó Internet por Minecraft: La Historia de Mirai",
+    "keywords_concepto": [
+      "Botnet Mirai",
+      "Ataque Dyn DNS",
+      "Minecraft DDoS",
+      "Paras Jha",
+      "Ciberseguridad IoT"
+    ],
+    "programado_para_madrid": "2026-12-11 18:00",
+    "youtube_video_id": "wwI2qD9OsZ4",
+    "fecha_publicacion": "2026-12-11T15:16:18.129Z"
   }
 ]
