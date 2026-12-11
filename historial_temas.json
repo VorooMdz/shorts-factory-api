@@ -1206,5 +1206,19 @@
     "paleta_color": "Naranja Fuego",
     "programado_para_madrid": "10/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-10T14:09:14.078Z"
+  },
+  {
+    "id_concepto": "ley_yerkes_dodson",
+    "subrama": "Efectos Paradójicos",
+    "titulo": "¿Por qué un poco de estrés te hace invencible? 📈",
+    "keywords_concepto": [
+      "yerkes-dodson",
+      "estres optimo",
+      "rendimiento bajo presion",
+      "ansiedad y productividad"
+    ],
+    "paleta_color": "Rojo Carmesí",
+    "programado_para_madrid": "11/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-11T14:31:22.540Z"
   }
 ]
