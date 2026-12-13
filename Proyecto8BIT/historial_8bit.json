@@ -973,5 +973,21 @@
     "programado_para_madrid": "2026-12-11 18:00",
     "youtube_video_id": "wwI2qD9OsZ4",
     "fecha_publicacion": "2026-12-11T15:16:18.129Z"
+  },
+  {
+    "id_concepto": "sonda_schiaparelli_bug_altitud_negativa_2016",
+    "subrama": "Bugs Letales y Errores de Ingeniería",
+    "titulo": "El Bug de la Sonda Schiaparelli en Marte",
+    "keywords_concepto": [
+      "sonda schiaparelli",
+      "bug espacial",
+      "exomars 2016",
+      "error de navegacion",
+      "altitud negativa",
+      "accidente aeroespacial"
+    ],
+    "programado_para_madrid": "2026-12-13 18:00",
+    "youtube_video_id": "-KVyeXd3Jgg",
+    "fecha_publicacion": "2026-12-13T14:46:26.557Z"
   }
 ]
