@@ -1235,5 +1235,20 @@
     "paleta_color": "Verde Neón",
     "programado_para_madrid": "12/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-12T14:27:34.975Z"
+  },
+  {
+    "id_concepto": "prosopagnosia_ceguera_facial",
+    "subrama": "Neuropsicología Clínica",
+    "titulo": "¿Por qué hay personas que no reconocen su propia cara? 🪞 🧠",
+    "keywords_concepto": [
+      "prosopagnosia",
+      "ceguera facial",
+      "giro fusiforme",
+      "reconocimiento facial",
+      "neuropsicología"
+    ],
+    "paleta_color": "Magenta Vibrante",
+    "programado_para_madrid": "13/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-13T15:07:26.699Z"
   }
 ]
