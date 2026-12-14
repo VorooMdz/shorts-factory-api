@@ -1250,5 +1250,20 @@
     "paleta_color": "Magenta Vibrante",
     "programado_para_madrid": "13/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-13T15:07:26.699Z"
+  },
+  {
+    "id_concepto": "test_dibujo_carga_cognitiva_vrij",
+    "subrama": "Detección de Mentiras",
+    "titulo": "¿Por qué un simple dibujo delata a un mentiroso? ✏️ 🧠",
+    "keywords_concepto": [
+      "detección de mentiras",
+      "aldert vrij",
+      "carga cognitiva espacial",
+      "memoria episódica",
+      "dibujo imprevisto"
+    ],
+    "paleta_color": "Cian Eléctrico",
+    "programado_para_madrid": "14/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-14T14:15:15.613Z"
   }
 ]
