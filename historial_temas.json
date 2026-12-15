@@ -1265,5 +1265,20 @@
     "paleta_color": "Cian Eléctrico",
     "programado_para_madrid": "14/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-14T14:15:15.613Z"
+  },
+  {
+    "id_concepto": "parpadeo_atencional",
+    "subrama": "Atención y Foco",
+    "titulo": "¿Por qué tu mente se queda ciega medio segundo? 👁️",
+    "keywords_concepto": [
+      "parpadeo atencional",
+      "atención visual",
+      "procesamiento cognitivo",
+      "foco",
+      "percepción"
+    ],
+    "paleta_color": "Amarillo Dorado",
+    "programado_para_madrid": "15/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-15T14:52:08.082Z"
   }
 ]
