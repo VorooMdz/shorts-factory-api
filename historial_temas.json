@@ -1295,5 +1295,20 @@
     "paleta_color": "Violeta Eléctrico",
     "programado_para_madrid": "16/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-16T14:29:12.763Z"
+  },
+  {
+    "id_concepto": "efecto_recencia_glanzer_cunitz",
+    "subrama": "Primeras Impresiones",
+    "titulo": "¿Por qué tu cerebro siempre recuerda solo el final? 🧠",
+    "keywords_concepto": [
+      "efecto de recencia",
+      "memoria a corto plazo",
+      "Glanzer y Cunitz",
+      "persuasión final",
+      "impresiones retrospectivas"
+    ],
+    "paleta_color": "Naranja Fuego",
+    "programado_para_madrid": "17/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-17T14:05:15.175Z"
   }
 ]
