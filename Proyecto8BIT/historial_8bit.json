@@ -1053,5 +1053,20 @@
     "programado_para_madrid": "2026-12-17 14:00",
     "youtube_video_id": "aWXua9LoRMg",
     "fecha_publicacion": "2026-12-16T22:37:56.801Z"
+  },
+  {
+    "id_concepto": "qantas_vuelo_72_glitch_adiru_2008",
+    "subrama": "Bugs Letales y Errores de Ingeniería",
+    "titulo": "El Glitch de Software que Lanzó un Airbus en Picado Mortal",
+    "keywords_concepto": [
+      "Qantas 72",
+      "Airbus A330",
+      "ADIRU bug",
+      "error de software aviacion",
+      "glitch fly-by-wire"
+    ],
+    "programado_para_madrid": "2026-12-17 18:00",
+    "youtube_video_id": "aCmpG7t2lWg",
+    "fecha_publicacion": "2026-12-17T15:13:37.389Z"
   }
 ]
