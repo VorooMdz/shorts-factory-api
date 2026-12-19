@@ -1325,5 +1325,20 @@
     "paleta_color": "Rojo Carmesí",
     "programado_para_madrid": "18/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-18T14:35:06.422Z"
+  },
+  {
+    "id_concepto": "ceguera_perspectiva_poder",
+    "subrama": "Psicología del Poder",
+    "titulo": "¿Por qué tener poder te vuelve egocéntrico sin notarlo? 🧠",
+    "keywords_concepto": [
+      "poder",
+      "empatía",
+      "perspectiva",
+      "experimento galinsky",
+      "letra e"
+    ],
+    "paleta_color": "Verde Neón",
+    "programado_para_madrid": "19/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-19T14:06:04.964Z"
   }
 ]
