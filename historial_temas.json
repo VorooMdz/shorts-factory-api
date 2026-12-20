@@ -1340,5 +1340,20 @@
     "paleta_color": "Verde Neón",
     "programado_para_madrid": "19/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-19T14:06:04.964Z"
+  },
+  {
+    "id_concepto": "efecto_dotacion_kahneman",
+    "subrama": "Economía Conductual",
+    "titulo": "¿Por qué crees que tus cosas valen el doble? ☕ 🧠",
+    "keywords_concepto": [
+      "efecto dotacion",
+      "endowment effect",
+      "sesgo de pertenencia",
+      "valoracion subjetiva",
+      "kahneman"
+    ],
+    "paleta_color": "Magenta Vibrante",
+    "programado_para_madrid": "20/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-20T14:34:09.986Z"
   }
 ]
