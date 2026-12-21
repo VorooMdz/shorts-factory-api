@@ -1355,5 +1355,20 @@
     "paleta_color": "Magenta Vibrante",
     "programado_para_madrid": "20/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-20T14:34:09.986Z"
+  },
+  {
+    "id_concepto": "efecto_senuelo_palomitas",
+    "subrama": "Neuromarketing",
+    "titulo": "El truco de las palomitas para hacerte gastar más 🍿",
+    "keywords_concepto": [
+      "efecto señuelo",
+      "anclaje de precios",
+      "arquitectura de decisiones",
+      "dan ariely",
+      "neuromarketing"
+    ],
+    "paleta_color": "Cian Eléctrico",
+    "programado_para_madrid": "21/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-21T14:22:30.335Z"
   }
 ]
