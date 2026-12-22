@@ -1117,5 +1117,20 @@
     "programado_para_madrid": "2026-12-20 18:00",
     "youtube_video_id": "5ic3fvD352A",
     "fecha_publicacion": "2026-12-20T15:06:41.927Z"
+  },
+  {
+    "id_concepto": "shamoon_saudi_aramco_ciberataque_2012",
+    "subrama": "Ciberespionaje y Jaque Mate al Sistema",
+    "titulo": "El ciberataque Shamoon contra Saudi Aramco",
+    "keywords_concepto": [
+      "Shamoon",
+      "Saudi Aramco",
+      "ciberataque",
+      "malware wiper",
+      "ciberespionaje industrial"
+    ],
+    "programado_para_madrid": "2026-12-22 14:00",
+    "youtube_video_id": "pWBc21O5Bug",
+    "fecha_publicacion": "2026-12-22T10:20:36.929Z"
   }
 ]
