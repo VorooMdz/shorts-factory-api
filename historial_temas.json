@@ -1400,5 +1400,20 @@
     "paleta_color": "Violeta Eléctrico",
     "programado_para_madrid": "23/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-23T14:12:29.811Z"
+  },
+  {
+    "id_concepto": "efecto_primera_noche_vigilancia",
+    "subrama": "Neurobiología del Sueño",
+    "titulo": "¿Por qué tu cerebro nunca duerme del todo en un hotel? 🏨",
+    "keywords_concepto": [
+      "efecto primera noche",
+      "sueño unihemisférico",
+      "vigilancia nocturna",
+      "neurobiología del sueño",
+      "despertar en hotel"
+    ],
+    "paleta_color": "Naranja Fuego",
+    "programado_para_madrid": "24/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-24T14:37:25.584Z"
   }
 ]
