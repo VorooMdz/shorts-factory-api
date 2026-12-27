@@ -1211,5 +1211,21 @@
     "programado_para_madrid": "2026-12-26 18:00",
     "youtube_video_id": "rLsP9-5QKNQ",
     "fecha_publicacion": "2026-12-26T16:25:52.994Z"
+  },
+  {
+    "id_concepto": "sleipner_a_bug_nastran_1991",
+    "subrama": "Bugs Letales y Errores de Ingeniería",
+    "titulo": "El bug que hundió una plataforma marina de 700 millones",
+    "keywords_concepto": [
+      "Sleipner A",
+      "bug NASTRAN",
+      "error de cálculo",
+      "colapso petrolera",
+      "fallo de ingeniería",
+      "desastre computacional"
+    ],
+    "programado_para_madrid": "2026-12-27 18:00",
+    "youtube_video_id": "EGXneVM4GMw",
+    "fecha_publicacion": "2026-12-27T15:52:42.019Z"
   }
 ]
