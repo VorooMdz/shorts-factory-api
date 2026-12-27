@@ -1430,5 +1430,20 @@
     "paleta_color": "Rojo Carmesí",
     "programado_para_madrid": "25/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-25T14:15:04.309Z"
+  },
+  {
+    "id_concepto": "efecto_hoagland_fiebre_tiempo",
+    "subrama": "Neurociencia del Tiempo",
+    "titulo": "¿Por qué el tiempo pasa tan lento cuando tienes fiebre? 🌡️",
+    "keywords_concepto": [
+      "efecto hoagland",
+      "reloj biológico",
+      "fiebre",
+      "percepción temporal",
+      "marcapasos químico"
+    ],
+    "paleta_color": "Verde Neón",
+    "programado_para_madrid": "27/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-27T14:58:57.217Z"
   }
 ]
