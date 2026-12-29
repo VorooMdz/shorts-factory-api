@@ -1445,5 +1445,20 @@
     "paleta_color": "Verde Neón",
     "programado_para_madrid": "27/12/2026 a las 18:00",
     "fecha_publicacion": "2026-12-27T14:58:57.217Z"
+  },
+  {
+    "id_concepto": "efecto_anclaje_negociacion",
+    "subrama": "Psicología de Negociación",
+    "titulo": "¿Por qué el primer número que oyes te manipula tanto? 💰",
+    "keywords_concepto": [
+      "efecto anclaje",
+      "negociación",
+      "kahneman tversky",
+      "sesgo cognitivo",
+      "precio ancla"
+    ],
+    "paleta_color": "Magenta Vibrante",
+    "programado_para_madrid": "29/12/2026 a las 18:00",
+    "fecha_publicacion": "2026-12-29T14:14:28.310Z"
   }
 ]
